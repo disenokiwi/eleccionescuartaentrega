@@ -1,0 +1,587 @@
+/* Cuarta entrega: se carga después de tercera.css */
+.txt b,.card b,.puntos b,.org-cab b{color:#fff;font-weight:800}
+.fig{max-width:980px;margin:clamp(32px,4vw,48px) auto 0}
+.ley{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0 0 22px;padding:0;list-style:none;font-size:14px;font-weight:600}
+.ley li{display:flex;align-items:center;gap:8px}.ley i{width:14px;height:14px;border-radius:4px;flex:none}
+.scroll{overflow-x:auto}
+.apiladas .fila{display:grid;grid-template-columns:150px 52px minmax(0,1fr);gap:10px;align-items:center;margin-bottom:10px}
+.apiladas .nom{font-size:14.5px;line-height:1.25}.apiladas .tot{text-align:right;font-weight:800;color:#6f6b85;font-size:15px}
+.pila{display:flex;gap:3px;height:48px}
+.pila span{display:grid;place-items:center;border-radius:5px;font-size:13px;font-weight:800;color:#17151f;min-width:0;white-space:nowrap}
+.apiladas .total{border-top:1px solid #dcdce3;padding-top:14px;margin:16px 0 0}.total .tot{color:#17151f}.total .pila{height:60px}
+.apiladas.dos .fila{grid-template-columns:56px 0 minmax(0,1fr);margin-bottom:18px}.apiladas.dos .pila{height:70px}.apiladas.dos .nom{font-size:18px}
+.dist .scroll .apiladas{min-width:660px}
+.nota-t{margin:-12px 0 10px;font-size:13.5px;color:#6f6b85}
+.disp{display:block;width:100%;height:auto}
+.zonas{font-size:14px}
+.zrow{display:grid;grid-template-columns:200px minmax(0,1fr);gap:14px;align-items:center;min-height:52px}
+.zn b{display:block;font-size:14.5px;line-height:1.25}.zn small{color:#6f6b85;font-size:12.5px}
+.zb{position:relative;height:100%;min-height:52px}
+.zb::before{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:2px solid #a4a6b0}
+.zb>span.pos,.zb>span.neg{position:absolute;top:10px;bottom:10px;width:var(--w);min-width:3px}
+.zb .pos{left:50%;background:#a855ff;border-radius:0 6px 6px 0}.zb .neg{right:50%;background:#00c3ff;border-radius:6px 0 0 6px}
+.zb em{position:absolute;top:50%;transform:translateY(-50%);font-style:normal;font-weight:800;font-size:15px;white-space:nowrap}
+.pos em{left:calc(100% + 8px)}.neg em{right:calc(100% + 8px)}
+.zh,.zh .zb{min-height:30px}.zh .hi,.zh .hv{position:absolute;top:4px;font-weight:600;font-size:13.5px;white-space:nowrap}
+.zh .hi{right:calc(50% + 10px)}.zh .hv{left:calc(50% + 10px)}
+.zfin{margin:8px 0 0 calc(214px + (100% - 214px)/2 + 10px);font-weight:800;font-size:15px}
+.columnas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,3vw,40px)}
+.barras{display:flex;align-items:flex-end;justify-content:center;gap:6px;height:270px;border-bottom:1px solid #dcdce3}
+.barras span{position:relative;flex:1;max-width:76px;height:calc(var(--h) * 5px);border-radius:10px 10px 0 0}
+.barras .a{background:#c9ccd4}.barras .b{background:#2ab7a3}
+.barras em{position:absolute;left:0;right:0;bottom:calc(100% + 6px);text-align:center;font-style:normal;font-size:15px;white-space:nowrap}.barras .b em{font-weight:800}
+.grupo p{margin:10px 0 0;text-align:center;font-weight:600;font-size:14px;line-height:1.3}
+.req{width:100%;border-collapse:collapse;font-size:15px}
+.req thead th{font-weight:600;font-size:12.5px;color:#6f6b85;line-height:1.25;padding:0 4px 14px}
+.req tbody th{text-align:left;font-weight:700;padding:9px 8px 9px 0;line-height:1.2}
+.req td{text-align:center;padding:7px 4px}.req .n{font-weight:700;white-space:nowrap;text-align:right}
+.req tr.sep{border-bottom:1px solid #dcdce3}
+.req i{display:inline-block;width:28px;height:28px;border-radius:50%;box-sizing:border-box;vertical-align:middle}
+.req .si{background:var(--p)}.req .no{border:2.5px solid #c9ccd4}
+
+/* datos generales */
+.datos-g{margin-top:0}.datos-g .card strong{display:block;color:var(--olive);font-size:var(--fs-h4);line-height:1.25;margin-bottom:10px}
+
+/* organizaciones */
+.intro-org{margin-top:clamp(48px,5vw,72px)}
+.org{margin-top:clamp(40px,4.5vw,60px);padding-top:clamp(36px,4vw,52px);border-top:1px solid var(--line)}
+.org-cab{display:flex;gap:clamp(20px,3vw,40px);align-items:center}
+.org-logo{display:grid;place-items:center;width:140px;height:140px;flex:none;border-radius:50%;background:#fff;border:5px solid var(--p);box-sizing:border-box;overflow:hidden}
+.org-logo img{display:block;width:74%;height:74%;object-fit:contain}
+.org h3{margin:0 0 8px;font-size:var(--fs-h3);font-weight:800;line-height:1.2;color:var(--p)}
+.org-cab p{margin:0;font-size:clamp(16px,1.3vw,19px);line-height:1.65;color:var(--text-2)}
+.org .card h5{margin:0 0 10px;font-size:var(--fs-h4);font-weight:800;line-height:1.25;color:var(--p)}
+.org .card.ancha{grid-column:1/-1}
+
+.dato{margin:20px auto 0;padding:clamp(20px,2.4vw,30px) clamp(22px,2.8vw,36px);border-radius:20px;background:#ece2ff;color:#201061;font-size:clamp(16px,1.25vw,18px);line-height:1.62}
+.dato p{margin:0}.dato strong{color:#201061;font-weight:800}
+
+/* plazas */
+.dim.primera{margin-top:0;padding-top:0;border-top:0}
+.lugar{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(22px,4vw,52px);align-items:start;margin-top:clamp(34px,4vw,52px)}
+.gana{margin:0;text-align:center}
+.gana img{display:block;width:180px;height:180px;margin:0 auto;border-radius:50%;object-fit:cover;object-position:50% 15%;border:5px solid var(--p);box-sizing:border-box;background:#fff}
+.gana figcaption{margin-top:12px;font-weight:800;line-height:1.3}
+.lugar h4{margin:0 0 14px;font-size:var(--fs-h3);font-weight:800;line-height:1.2;color:var(--p)}
+.puntos,.puntos ul{margin:0;padding:0;list-style:none;font-size:clamp(16px,1.25vw,18px);line-height:1.62;color:var(--text-2)}
+.puntos li{position:relative;padding-left:22px;margin-bottom:12px}
+.puntos li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--p)}
+.puntos ul{margin-top:10px;font-size:1em}.puntos ul li::before{background:none;border:2px solid var(--p);box-sizing:border-box}
+.otros .card strong{display:block}
+.exc{margin-top:28px}
+
+@media(max-width:860px){
+  .lugar{grid-template-columns:1fr}.gana img{width:150px;height:150px}.lugar h4{text-align:center}
+  .org-cab{flex-direction:column;text-align:center}.org .card.ancha{grid-column:auto}
+}
+@media(max-width:620px){
+  .zrow{grid-template-columns:1fr;gap:2px;padding-top:8px}.zh{padding:0}.zh .zn{display:none}.zb,.zb{min-height:34px}.zb>span.pos,.zb>span.neg{top:5px;bottom:5px}.zfin{margin:12px 0 0;text-align:center}
+  .zb em{font-size:13px}.zb>span.pos,.zb>span.neg{width:calc(var(--w) * .88)}
+  .columnas{grid-template-columns:1fr 1fr;row-gap:30px}.barras{height:230px;} .barras span{height:calc(var(--h) * 4px)}
+  .req{font-size:12.5px}.req thead th{font-size:10px;padding:0 1px 10px}.req i{width:20px;height:20px}.req td{padding:7px 1px}
+  .apiladas.dos .pila{height:52px}.apiladas.dos .fila{grid-template-columns:44px 0 minmax(0,1fr);gap:6px}.apiladas.dos .nom{font-size:15px}.apiladas.dos .pila span{font-size:11.5px}
+  .disp{min-width:640px}
+}
+.sec .pano.otros .card:nth-child(1){background:var(--lavender)}
+.sec .pano.otros .card:nth-child(2){background:var(--olive)}
+.sec .pano.otros .card:nth-child(3){background:#00c3ff}
+.sec .pano.otros .card,.sec .pano.otros .card strong,.sec .pano.otros .card p{color:#201061}
+
+/* 01 · iconos más grandes y de igual tamaño */
+.datos-g .card .ic{--s:76px;width:76px;height:76px;margin-bottom:20px}
+/* flecha pequeña que señala el segundo párrafo */
+.datos-g .flecha{position:relative;padding-left:30px}
+.datos-g .flecha::before{content:"";position:absolute;left:8px;top:calc(.8em - 12px);width:18px;height:18px;background:var(--olive);
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 3v9a3 3 0 0 0 3 3h9.2l-3.6-3.6L14 10l6 6-6 6-1.4-1.4 3.6-3.6H7a5 5 0 0 1-5-5V3z'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 3v9a3 3 0 0 0 3 3h9.2l-3.6-3.6L14 10l6 6-6 6-1.4-1.4 3.6-3.6H7a5 5 0 0 1-5-5V3z'/%3E%3C/svg%3E") center/contain no-repeat}
+
+/* 02 · frase clave integrada en el mismo párrafo, centrado */
+.sec.t02 .wrap>p.txt.centrado.corrido{text-align:center}
+.sec.t02 .wrap>p.txt.corrido .clave{display:inline;margin:0;font-size:inherit;line-height:inherit;letter-spacing:0;text-align:inherit}
+
+/* 02 · frase morada +2 pt y segundo párrafo alineado al ancho del gráfico */
+.sec.t02 .wrap>p.txt.corrido .clave{font-size:calc(clamp(17px,1.55vw,20px) + 4px)}
+.sec.t02 .wrap>p.txt:not(.corrido){max-width:980px;margin-left:auto;margin-right:auto;text-align:left}
+
+/* 02 · icono sobre "A continuación" */
+.ic-intro{--s:76px;margin:clamp(28px,3vw,40px) auto 12px}
+.ic-intro+.intro-org{margin-top:0}
+
+/* 02 · "A continuación": icono al lado del texto, en negritas */
+.intro-fila{display:flex;align-items:center;justify-content:center;gap:clamp(18px,2.6vw,36px);margin-top:clamp(48px,5vw,72px)}
+.intro-fila .ic-intro{--s:72px;width:72px;height:72px;margin:0}
+.intro-fila .intro-org{margin:0;max-width:none;text-align:left;font-weight:800;color:#fff;font-size:clamp(17px,1.8vw,24px);line-height:1.3;text-wrap:wrap}
+@media(max-width:620px){.intro-fila{flex-direction:column}.intro-fila .intro-org{text-align:center}.intro-fila .intro-org br{display:none}}
+
+/* 02 · fragmentación: círculos con logos + texto en tres niveles */
+.sec.t02 .frag{display:grid;grid-template-columns:auto 1fr;column-gap:clamp(18px,2.4vw,32px);max-width:980px;margin:0 auto clamp(18px,2vw,26px);text-align:left}
+.frag p{margin:0}
+.frag .f1{grid-column:2;grid-row:1;font-weight:800;color:#fff;font-size:clamp(16px,1.5vw,19px);line-height:1.5}
+.frag .f2{grid-column:2;grid-row:2;color:var(--text-2);font-size:clamp(16px,1.5vw,19px);line-height:1.5}
+.frag .f3{grid-column:2;grid-row:3;font-weight:800;color:var(--lavender);font-size:clamp(26px,3.3vw,44px);line-height:1.12;letter-spacing:-.01em;margin-top:4px;text-wrap:balance}
+.frag-circ{grid-column:1;grid-row:2/4;display:flex;flex-direction:column;justify-content:center;gap:clamp(8px,1vw,12px)}
+.frag-circ span{display:grid;place-items:center;width:clamp(64px,7.4vw,92px);aspect-ratio:1;border-radius:50%;background:#fff;overflow:hidden}
+.frag-circ img{display:block;height:auto}
+.frag-circ .l-adn{width:68%;border-radius:4px}
+.frag-circ .l-rc{width:58%}
+@media(max-width:620px){.sec.t02 .frag{grid-template-columns:1fr}.frag .f1,.frag .f2,.frag .f3{grid-column:1}.frag-circ{grid-column:1;grid-row:auto;flex-direction:row;order:-1;margin-bottom:12px}}
+
+/* 02 · ajuste: f1 y f2 en una sola línea, f3 en dos; círculos más pequeños */
+.sec.t02 .frag{max-width:1120px}
+.frag .f1,.frag .f2{white-space:nowrap;font-size:clamp(12px,1.3vw,17px)}
+.frag .f3{white-space:nowrap;font-size:clamp(18px,2.5vw,36px);text-wrap:wrap}
+.frag-circ span{width:clamp(52px,5.8vw,76px)}
+@media(max-width:620px){.frag .f1,.frag .f2,.frag .f3{white-space:normal}.frag .f3 br{display:none}.frag .f1,.frag .f2{font-size:16px}.frag .f3{font-size:24px}}
+
+/* 02 · textos juntos y círculos alineados como la referencia */
+.sec.t02 .frag{--f3:clamp(18px,2.5vw,36px);column-gap:calc(var(--f3)*.5);align-items:center}
+.frag .f1{line-height:1.25;margin-bottom:2px;align-self:end}
+.frag .f2{line-height:1.25;margin-bottom:0;align-self:start}
+.frag .f3{font-size:var(--f3);line-height:1.05;margin-top:2px;align-self:start}
+.frag-circ{grid-row:2/4;align-self:stretch;justify-content:center;gap:calc(var(--f3)*.14)}
+.frag-circ span{width:calc(var(--f3)*1.4);height:calc(var(--f3)*1.4);aspect-ratio:auto}
+@media(max-width:620px){.sec.t02 .frag{--f3:24px}.frag-circ span{width:56px;height:56px}}
+
+/* 02 · bloque centrado en el espacio (ancho = contenido) */
+.sec.t02 .frag{width:max-content;max-width:none;margin-left:50%;transform:translateX(-50%);margin-right:0}
+@media(max-width:620px){.sec.t02 .frag{width:auto;margin-left:auto;margin-right:auto;transform:none}}
+
+/* 02 · f1 y f2 al mismo tamaño que el texto de las organizaciones */
+.frag .f1,.frag .f2{font-size:clamp(16px,1.3vw,19px)}
+
+/* ADN · tarjetas en lavanda claro #d9cdf9 con icono */
+.org.adn .card{background:#d9cdf9;border-color:#d9cdf9;color:#201061}
+.org.adn .card p{color:#2b2058}
+.org.adn .card b,.org.adn .card strong{color:#201061}
+.org.adn .card h5{color:#6a1fcf}
+.org.adn .card .ic{--s:72px;--c:#6a1fcf;width:72px;height:72px;margin-bottom:14px}
+
+/* ADN · tarjetas al 70 % de opacidad y primera tarjeta con círculo + logo RC */
+.org.adn .card{background:rgba(217,205,249,.7);border-color:rgba(217,205,249,.7)}
+.org.adn .card p.neg{font-weight:800;color:#201061}
+.org.adn .con-circ{display:flex;align-items:center;gap:clamp(14px,1.8vw,22px);margin-top:14px}
+.org.adn .con-circ p{margin:0}
+.org.adn .circ{flex:none;display:grid;place-items:center;width:clamp(64px,6vw,80px);height:clamp(64px,6vw,80px);border-radius:50%;background:#fff}
+.org.adn .circ img{display:block;width:60%;height:auto}
+
+/* ADN · Alcaldías: foto en círculo grande + círculo pequeño blanco con logo */
+.org.adn .con-foto{align-items:flex-start;gap:clamp(16px,2vw,26px)}
+.org.adn .foto-c{position:relative;flex:none;width:clamp(96px,9.5vw,130px);height:clamp(96px,9.5vw,130px)}
+.org.adn .foto-c .foto{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 20%}
+.org.adn .foto-c .mini{position:absolute;right:-12%;bottom:-12%;display:grid;place-items:center;width:46%;height:46%;border-radius:50%;background:#fff;overflow:hidden;box-shadow:0 0 0 3px rgba(217,205,249,.9)}
+.org.adn .foto-c .mini img{display:block;width:68%;height:auto;border-radius:3px}
+
+/* Alcaldías · foto más pequeña para no tapar el texto */
+.org.adn .foto-c{width:clamp(72px,7vw,96px);height:clamp(72px,7vw,96px);margin-right:clamp(8px,1vw,14px)}
+.org.adn .foto-c .mini{right:-10%;bottom:-10%;width:42%;height:42%}
+
+/* ADN · tarjetas al 50 % de opacidad */
+.org.adn .card{background:rgba(217,205,249,.5);border-color:rgba(217,205,249,.5)}
+
+/* ADN · textos de las tarjetas en blanco */
+.org.adn .card,.org.adn .card p,.org.adn .card p.neg,.org.adn .card b,.org.adn .card strong{color:#fff}
+
+/* ADN · títulos e íconos en #d5cbe3 */
+.org.adn .card h5{color:#d5cbe3}
+.org.adn .card .ic{--c:#d5cbe3}
+
+/* Revolución Ciudadana · iconos en las tarjetas */
+.org.rc .card .ic{--s:72px;--c:var(--p);width:72px;height:72px;margin-bottom:14px}
+
+/* ADN · tarjetas al 30 % de opacidad */
+.org.adn .card{background:rgba(217,205,249,.3);border-color:rgba(217,205,249,.3)}
+
+/* "El dato": icono a la izquierda, etiqueta y texto a la derecha */
+.dato.dato-ic{display:flex;align-items:flex-start;gap:clamp(16px,2.2vw,28px)}
+.dato-ic .ic{--s:72px;--c:#201061;width:72px;height:72px;flex:none;margin:0}
+.dato-ic>div p+p{margin-top:6px}
+@media(max-width:620px){.dato.dato-ic{flex-direction:column;align-items:flex-start}}
+
+/* ADN · títulos e íconos #a855ff, tarjetas al 15 % */
+.org.adn .card h5{color:#a855ff}
+.org.adn .card .ic{--c:#a855ff}
+.org.adn .card{background:rgba(217,205,249,.15);border-color:rgba(217,205,249,.15)}
+
+/* El dato (RC) · fondo #56c1f9 al 20 %, texto e ícono en blanco */
+.dato.dato-ic{background:rgba(86,193,249,.2);color:#fff}
+.dato.dato-ic p,.dato.dato-ic strong,.dato.dato-ic b{color:#fff}
+.dato-ic .ic{--c:#fff}
+
+/* El dato (RC) · fondo #56c1f9 al 100 %, texto e ícono azul oscuro */
+.dato.dato-ic{background:#56c1f9;color:#201061}
+.dato.dato-ic p,.dato.dato-ic strong,.dato.dato-ic b{color:#201061}
+.dato-ic .ic{--c:#201061}
+
+/* Pachakutik · tarjetas #e1ef93 al 10 % */
+.org.pk .card{background:rgba(225,239,147,.1);border-color:rgba(225,239,147,.1)}
+
+/* Pachakutik · tarjetas #e1ef93 al 20 % */
+.org.pk .card{background:rgba(225,239,147,.2);border-color:rgba(225,239,147,.2)}
+
+/* Pachakutik · iconos en las tarjetas */
+.org.pk .card .ic{--s:72px;--c:var(--p);width:72px;height:72px;margin-bottom:14px}
+
+/* PSC · tarjetas #f0c145 al 20 %; el dato al 100 % */
+.org.psc .card{background:rgba(240,193,69,.2);border-color:rgba(240,193,69,.2)}
+.org.psc .dato{background:#f0c145}
+
+/* PSC · iconos, fotos en círculos y "El dato" */
+.org.psc .card .ic{--s:72px;--c:var(--p);width:72px;height:72px;margin-bottom:14px}
+.fotos-pr{display:flex;gap:clamp(16px,2.4vw,32px);margin-top:16px}
+.fotos-pr span{display:block;width:clamp(72px,7vw,96px);height:clamp(72px,7vw,96px);border-radius:50%;overflow:hidden;background:#fff}
+.fotos-pr img{display:block;width:100%;height:100%;object-fit:cover}
+.fotos-pr .jt{transform:scale(2.1);transform-origin:50% 22%}
+.fotos-pr .jb{transform:scale(2.3);transform-origin:54% 16%}
+
+/* PSC · prefecturas: texto a la izquierda, fotos en círculos apiladas a la derecha */
+.pr-fila{display:flex;align-items:center;gap:clamp(14px,2vw,26px)}
+.pr-fila p{flex:1;margin:0}
+.fotos-pr{flex:none;flex-direction:column;gap:8px;margin:0}
+.fotos-pr span{position:relative;width:clamp(52px,5vw,66px);height:clamp(52px,5vw,66px)}
+.fotos-pr img{position:absolute;max-width:none;height:auto;object-fit:fill;transform:none}
+.fotos-pr .jt{width:210%;left:-57%;top:-1%}
+.fotos-pr .jb{width:230%;left:-74%;top:13%}
+@media(max-width:620px){.pr-fila{flex-direction:column;align-items:flex-start}.fotos-pr{flex-direction:row}}
+
+/* PSC · círculos 15 % más pequeños, cabeza con aire arriba y cuello */
+.fotos-pr span{width:clamp(44px,4.25vw,56px);height:clamp(44px,4.25vw,56px)}
+.fotos-pr .jt{width:210%;left:-57.6%;top:-4.8%}
+.fotos-pr .jb{width:230%;left:-74%;top:7.4%}
+
+/* PSC · rostros más pequeños dentro del círculo */
+.fotos-pr .jt{width:160%;left:-32%;top:1.2%}
+.fotos-pr .jb{width:170%;left:-41.8%;top:10.6%}
+
+/* RC · el dato dentro de la tarjeta de Alcaldías */
+.org.rc .card .dato-in{margin:16px 0 0;padding:clamp(14px,1.6vw,20px) clamp(16px,2vw,24px);border-radius:16px;gap:clamp(12px,1.6vw,20px);font-size:clamp(14px,1.1vw,16px);line-height:1.5}
+.org.rc .card .dato-in .ic{--s:52px;width:52px;height:52px;margin:0}
+.org.rc .card .dato-in p{color:#201061;font-size:inherit}
+
+/* RC · orden: Alcaldías + Evolución arriba, su dato debajo de Alcaldías, luego Prefecturas y el dato final */
+.rc-grid>.dato{margin:0}
+@media(min-width:861px){
+  .rc-grid>.card:nth-child(1){grid-column:1;grid-row:1}
+  .rc-grid>.card.ancha{grid-column:2;grid-row:1/3}
+  .rc-grid>.dato:nth-child(3){grid-column:1;grid-row:2}
+  .rc-grid>.card:nth-child(4){grid-column:1/-1;grid-row:3}
+  .rc-grid>.dato:nth-child(5){grid-column:1/-1;grid-row:4}
+}
+
+/* RC · Evolución electoral: los dos párrafos aprovechan la altura de la tarjeta */
+@media(min-width:861px){
+  .rc-grid>.card.ancha{display:flex;flex-direction:column}
+  .rc-grid>.card.ancha p{font-size:clamp(17px,1.5vw,21px);line-height:1.7;margin:0}
+  .rc-grid>.card.ancha p:first-of-type{margin-top:6px}
+  .rc-grid>.card.ancha p:last-of-type{margin-top:auto;padding-top:16px}
+}
+
+/* ADN · frases de apertura (suma 7 prefecturas / tiene 24 alcaldías) en Sora ligera lavanda, 21 px */
+.org.adn .card p.neg{font-weight:300;color:var(--lavender);font-size:21px;line-height:1.3}
+
+/* PSC · fotos arriba a la derecha de la tarjeta, con borde amarillo */
+.org.psc .card{position:relative}
+.pr-fila{display:block}
+.org.psc .fotos-pr{position:absolute;top:clamp(22px,2.4vw,34px);right:clamp(24px,12%,120px);flex-direction:row;gap:clamp(14px,2vw,26px);margin:0}
+.org.psc .fotos-pr span{width:clamp(72px,6.6vw,92px);height:clamp(72px,6.6vw,92px);border:3px solid var(--p);box-sizing:border-box;background:#fff}
+@media(max-width:620px){.org.psc .fotos-pr{position:static;margin:0 0 14px}}
+
+/* PSC · Javier Buitrón: cabeza completa y rostro centrado */
+.fotos-pr .jb{width:150%;left:-31%;top:18%}
+
+/* Pichincha · nuevo diseño: foto a la izquierda; texto, dato y tres tarjetas */
+.lugar-nuevo{row-gap:clamp(22px,2.4vw,32px)}
+.lugar-nuevo .ln-der h4{margin:0 0 clamp(14px,1.6vw,22px)}
+.lugar-nuevo .ln-intro{margin:0 0 clamp(16px,1.8vw,24px);font-size:clamp(16px,1.25vw,18px);line-height:1.62;color:var(--text-2)}
+.lugar-nuevo .ln-der .dato{margin:0}
+.lugar-nuevo .ln-der .dato .ic{--s:64px;width:64px;height:64px}
+.ln-cards{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.6vw,22px)}
+.ln-card{border-radius:20px;padding:clamp(20px,2.2vw,30px);font-size:clamp(15px,1.15vw,17px);line-height:1.6}
+.ln-card p{margin:0}
+.ln-card.ln-s{background:var(--p);color:#201061}
+.ln-card.ln-s p{color:#201061}
+.ln-card.ln-l{background:rgba(0,195,255,.1);border:1px solid rgba(0,195,255,.1);color:var(--text-2)}
+.lugar-nuevo .ln-resto{grid-column:1/-1}
+@media(max-width:860px){.ln-cards{grid-template-columns:1fr}}
+
+/* Pichincha · Giovanna Ubidia (mismo diseño, color #f0c145) */
+.lugar-gio{--p:#f0c145;grid-template-columns:200px minmax(0,1fr);align-items:start}
+.lugar-gio .gana{grid-column:1;grid-row:1}
+.lugar-gio .gana-zoom .gz{position:relative;display:block;width:180px;height:180px;margin:0 auto;border-radius:50%;overflow:hidden;border:5px solid var(--p);box-sizing:border-box;background:#fff}
+.lugar-gio .gana-zoom img{position:absolute;display:block;max-width:none;height:auto;width:340%;left:-113.9%;top:-42.3%;border:0;border-radius:0;object-fit:fill;margin:0}
+.lugar-gio .gio-intro{grid-column:2;grid-row:1;margin:0;align-self:center}
+.lugar-gio .gio-label{grid-column:1;grid-row:2;margin:0;font-weight:800;font-size:clamp(17px,1.4vw,20px);line-height:1.3;color:var(--p);text-align:center;align-self:center}
+.lugar-gio .gio-cards{grid-column:2;grid-row:2}
+.lugar-gio .ln-card.ln-l{background:rgba(240,193,69,.1);border-color:rgba(240,193,69,.1)}
+.lugar-gio .ln-card.ln-s{background:#f0c145;color:#201061}
+.lugar-gio .gio-full{grid-column:1/-1;grid-row:3}
+@media(max-width:860px){
+  .lugar-gio{grid-template-columns:1fr}
+  .lugar-gio .gana,.lugar-gio .gio-intro,.lugar-gio .gio-label,.lugar-gio .gio-cards,.lugar-gio .gio-full{grid-column:1;grid-row:auto}
+  .lugar-gio .gana-zoom .gz{width:150px;height:150px}
+  .lugar-gio .gio-label{text-align:left}
+}
+
+/* Giovanna · foto nueva sin zoom; tarjetas de cantones más cortas y la final más grande */
+.lugar-gio .gana-zoom img{position:static;width:100%;height:100%;left:auto;top:auto;object-fit:cover;object-position:50% 12%}
+.lugar-gio .gio-cards{align-items:start}
+.lugar-gio .gio-cards .ln-card{padding:clamp(12px,1.3vw,16px) clamp(16px,1.6vw,20px);font-size:clamp(14px,1.05vw,16px);line-height:1.5}
+.lugar-gio .gio-full{padding:clamp(28px,3.4vw,46px) clamp(24px,3vw,40px);min-height:clamp(120px,12vw,170px);display:flex;align-items:center;font-size:clamp(17px,1.5vw,21px);line-height:1.6}
+
+/* Giovanna · tarjetas de cantones del mismo alto, la de Puerto Quito más ancha; tarjeta final más compacta */
+@media(min-width:861px){
+  .lugar-gio .gio-cards{grid-template-columns:1fr 1fr 1.75fr;align-items:stretch}
+}
+.lugar-gio .gio-cards .ln-card{padding:clamp(22px,2.3vw,32px) clamp(22px,2.6vw,36px);display:flex;align-items:flex-start}
+.lugar-gio .gio-full{padding:clamp(20px,2.3vw,32px) clamp(24px,3vw,40px);min-height:0;align-items:center}
+
+/* Giovanna · todo un poco más arriba */
+@media(min-width:861px){
+  .lugar-gio{row-gap:clamp(14px,1.6vw,22px)}
+  .lugar-gio .gio-label,.lugar-gio .gio-cards{margin-top:clamp(-96px,-6vw,-60px)}
+  .lugar-gio .gio-intro{align-self:start;margin-top:clamp(24px,3.4vw,48px)}
+}
+
+/* Giovanna · bajar la etiqueta y el texto de Giovanna */
+@media(min-width:861px){
+  .lugar-gio .gio-label{margin-top:clamp(0px,0.5vw,8px)}
+  .lugar-gio .gio-intro{margin-top:clamp(44px,5.2vw,72px)}
+}
+
+/* Quito · foto a la izquierda, texto arriba y tres tarjetas al 10 % */
+.lugar-q{align-items:start}
+.lugar-q .gana{grid-column:1;grid-row:1/3}
+.lugar-q .ln-der{grid-column:2;grid-row:1}
+.lugar-q .ln-cards{grid-column:2;grid-row:2}
+.lugar-q .ln-card.ln-l{background:rgba(0,195,255,.1);border-color:rgba(0,195,255,.1)}
+@media(max-width:860px){
+  .lugar-q .gana,.lugar-q .ln-der,.lugar-q .ln-cards{grid-column:1;grid-row:auto}
+}
+
+/* Quito · columnas 2 : 1 : 1,05, mismo alto y más compactas */
+@media(min-width:861px){
+  .lugar-q .ln-cards{grid-template-columns:1.9fr 1fr 1.05fr;align-items:stretch}
+}
+.lugar-q .ln-card{padding:clamp(22px,2.4vw,34px) clamp(22px,2.6vw,36px)}
+
+/* Quito · Harold Burbano: foto a la izquierda, texto arriba y tarjeta al 100 % */
+.lugar-b{align-items:start}
+.lugar-b .gana{grid-column:1;grid-row:1/3}
+.lugar-b .gana img{object-position:50% 28%}
+.lugar-b .lb-intro{grid-column:2;grid-row:1;margin:0;align-self:center}
+.lugar-b .lb-card{grid-column:2;grid-row:2;background:var(--p);color:#201061;padding:clamp(20px,2.3vw,32px) clamp(24px,3vw,40px);font-size:clamp(15px,1.25vw,18px);line-height:1.6}
+.lugar-b .lb-card p{color:#201061;margin:0}
+@media(max-width:860px){.lugar-b .gana,.lugar-b .lb-intro,.lugar-b .lb-card{grid-column:1;grid-row:auto}}
+
+/* Guayas · mismo diseño que Burbano, en verde #00c682 */
+.lugar-g .lb-intro{align-self:start}
+.lugar-g .ln-der h4{margin:0 0 clamp(14px,1.6vw,22px)}
+.lugar-g .ln-resto{grid-column:1/-1;grid-row:3}
+@media(max-width:860px){.lugar-g .ln-resto{grid-row:auto}}
+
+/* Guayas · cuadro más pegado al texto principal */
+.lugar-g{row-gap:clamp(6px,0.8vw,10px)}
+.lugar-g .ln-der .ln-intro{margin-bottom:0}
+
+/* Guayas · Sofía Espín: mismo diseño, foto con encuadre */
+.lugar-s{row-gap:clamp(6px,0.8vw,10px)}
+.lugar-s .gana-zoom .gz{position:relative;display:block;width:180px;height:180px;margin:0 auto;border-radius:50%;overflow:hidden;border:5px solid var(--p);box-sizing:border-box;background:#fff}
+.lugar-s .gana-zoom img{position:absolute;display:block;max-width:none;height:auto;width:150%;left:-30%;top:-8.75%;border:0;border-radius:0;object-fit:fill;margin:0}
+.lugar-s .ln-intro{margin-bottom:0}
+@media(max-width:860px){.lugar-s .gana-zoom .gz{width:150px;height:150px}}
+
+/* Guayas · cuadros más ajustados (menos alto) */
+.lugar-g .lb-card,.lugar-s .lb-card{padding-top:clamp(12px,1.35vw,18px);padding-bottom:clamp(12px,1.35vw,18px);line-height:1.5}
+
+/* Guayaquil · Viteri: texto principal, tarjeta secundaria al 10 % y tres tarjetas (2 al 100 %, 1 al 10 %) */
+.lugar-v{align-items:start;row-gap:clamp(10px,1.2vw,16px)}
+.lugar-v .gana{grid-column:1;grid-row:1/3}
+.lugar-v .ln-der{grid-column:2;grid-row:1}
+.lugar-v .ln-der .ln-intro{margin-bottom:0}
+.lugar-v .lv-wide{grid-column:2;grid-row:2;padding:clamp(12px,1.35vw,18px) clamp(20px,2.4vw,32px);line-height:1.5}
+.lugar-v .lv-cards{grid-column:1/-1;grid-row:3;margin-top:clamp(8px,1vw,14px);align-items:stretch}
+.lugar-v .ln-card.ln-l{background:rgba(168,85,255,.1);border:1px solid rgba(168,85,255,.1);color:var(--text-2)}
+.lugar-v .ln-card.ln-s{background:var(--p);color:#201061}
+.lugar-v .ln-card.ln-s p,.lugar-v .ln-card.ln-s b{color:#201061}
+.lugar-v .ln-card.ln-l b{color:#fff}
+@media(max-width:860px){.lugar-v .gana,.lugar-v .ln-der,.lugar-v .lv-wide,.lugar-v .lv-cards{grid-column:1;grid-row:auto}}
+
+/* Guayaquil · texto blanco en los cuadros al 100 % */
+.lugar-v .ln-card.ln-s,.lugar-v .ln-card.ln-s p,.lugar-v .ln-card.ln-s b{color:#fff}
+
+/* Azuay · Carpio: texto principal, cuadro ancho y dos cuadros, todos al 100 % */
+.lugar-z{align-items:start;row-gap:clamp(8px,1vw,14px)}
+.lugar-z .gana{grid-column:1;grid-row:1/3}
+.lugar-z .ln-der{grid-column:2;grid-row:1}
+.lugar-z .ln-der .ln-intro{margin-bottom:0}
+.lugar-z .lz-wide{grid-column:2;grid-row:2}
+.lugar-z .lz-cards{grid-column:1/-1;grid-row:3;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;margin-top:clamp(2px,.4vw,6px)}
+.lugar-z .ln-card.ln-s{background:var(--p);color:#fff;padding:clamp(14px,1.6vw,22px) clamp(20px,2.4vw,32px);line-height:1.55}
+.lugar-z .ln-card.ln-s p,.lugar-z .ln-card.ln-s b{color:#fff}
+@media(max-width:860px){.lugar-z .gana,.lugar-z .ln-der,.lugar-z .lz-wide,.lugar-z .lz-cards{grid-column:1;grid-row:auto}.lugar-z .lz-cards{grid-template-columns:1fr}}
+
+/* Cuenca · Lloret: texto principal y dos cuadros al 100 % a la derecha de la foto */
+.lugar-c{align-items:start;row-gap:clamp(10px,1.2vw,16px)}
+.lugar-c .gana{grid-column:1;grid-row:1/3}
+.lugar-c .ln-der{grid-column:2;grid-row:1}
+.lugar-c .ln-der .ln-intro{margin-bottom:0}
+.lugar-c .lc-cards{grid-column:2;grid-row:2;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.lugar-c .ln-card.ln-s{background:var(--p);color:#201061;padding:clamp(16px,1.9vw,26px) clamp(20px,2.4vw,32px);line-height:1.55}
+.lugar-c .ln-card.ln-s p,.lugar-c .ln-card.ln-s b{color:#201061}
+@media(max-width:860px){.lugar-c .gana,.lugar-c .ln-der,.lugar-c .lc-cards{grid-column:1;grid-row:auto}.lugar-c .lc-cards{grid-template-columns:1fr}}
+
+/* Otros datos · iconos en las tarjetas */
+.otros .card .ic{--s:72px;--c:#201061;width:72px;height:72px;margin-bottom:14px}
+
+/* Otros datos · las negritas conservan el color oscuro del texto */
+.otros .card b{color:inherit}
+
+/* 04 · concejos: mismo formato por niveles que la sección 02, centrado */
+.sec.t04>.wrap>p.frag-c{max-width:none;margin:0 auto;text-align:center;font-size:clamp(16px,1.3vw,19px);line-height:1.3;color:var(--text-2)}
+.sec.t04>.wrap>p.frag-c .clave{display:block;margin:2px auto 0;text-align:center;font-size:clamp(24px,3.1vw,42px);line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+.sec.t04>.wrap>p.frag-c2{max-width:none;margin:clamp(12px,1.4vw,18px) auto 0;text-align:center;font-size:clamp(16px,1.3vw,19px);line-height:1.45}
+
+/* 04 · párrafo final alineado a la derecha */
+.sec.t04>.wrap>p.frag-c2{text-align:right}
+
+/* 04 · todo el texto alineado a la izquierda */
+.sec.t04>.wrap>p.frag-c,.sec.t04>.wrap>p.frag-c2,.sec.t04>.wrap>p.frag-c .clave{text-align:left}
+.sec.t04>.wrap>p.frag-c .clave{margin-left:0;margin-right:0}
+
+/* 04 · ambos párrafos a la izquierda (gana a la regla de tercera.css que los centraba) */
+.sec.t04>.wrap>p.txt.frag-c,.sec.t04>.wrap>p.txt.frag-c2,.sec.t04>.wrap>p.txt.frag-c .clave,.sec.t04>.wrap>p.txt.frag-c2 strong{text-align:left!important}
+.sec.t04>.wrap>p.txt.frag-c .clave{margin-left:0!important;margin-right:0!important}
+
+/* Excepciones de concejos · ícono a la izquierda del texto */
+.exc .card{display:flex;align-items:center;gap:clamp(16px,2vw,28px)}
+.exc .card .ic{--s:64px;--c:#d4bbff;flex:0 0 64px;width:64px;height:64px;margin:0}
+.exc .card p{margin:0;flex:1}
+@media(max-width:620px){.exc .card{flex-direction:column;align-items:flex-start}}
+
+/* Acuerdos clave · círculo blanco con ícono y cuadro al 100 % */
+.acuerdo{display:flex;align-items:center;gap:clamp(20px,3vw,44px);margin-top:clamp(20px,2.4vw,32px);padding:clamp(18px,2.2vw,30px) clamp(24px,3.4vw,52px);border-radius:28px;background:#d4bbff;color:#201061}
+.acuerdo .ac-c{flex:0 0 auto;display:grid;place-items:center;width:clamp(84px,9vw,120px);height:clamp(84px,9vw,120px);border-radius:50%;background:#fff}
+.acuerdo .ic{--s:56%;--c:#201061;width:56%;height:56%;margin:0}
+.acuerdo p{margin:0;flex:1;color:#201061;font-size:clamp(16px,1.3vw,19px);line-height:1.5;text-align:left}
+@media(max-width:620px){.acuerdo{flex-direction:column;align-items:flex-start}}
+.acuerdo b{color:#201061}
+
+/* 05 · permanencia: mismo formato y tamaños que la sección 04, alineado a la izquierda */
+.sec.t05>.wrap>p.txt.f5{max-width:none;margin:0 auto clamp(12px,1.4vw,18px);font-size:clamp(16px,1.3vw,19px);line-height:1.45;text-align:left!important}
+.sec.t05>.wrap>p.txt.f5b{line-height:1.3;margin-bottom:clamp(12px,1.4vw,18px)}
+.sec.t05>.wrap>p.txt.f5 .clave{display:block;margin:2px 0 4px!important;text-align:left!important;font-size:clamp(24px,3.1vw,42px);line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+
+/* 05 · "De las 11 que participaron, solo ADN…" en un solo párrafo, la frase grande sigue a la coma */
+.sec.t05>.wrap>p.txt.f5b .clave{display:inline!important;margin:0!important;line-height:1.15;text-wrap:wrap}
+.sec.t05>.wrap>p.txt.f5b{line-height:1.25}
+
+/* 05 · frase grande a todo el ancho, sin balanceo */
+.sec.t05>.wrap>p.txt.f5 .clave{text-wrap:wrap!important;max-width:none!important;width:100%}
+
+/* Pichincha (Tonello y Giovanna) · íconos en cuadros principales y flechas en los secundarios */
+.lugar-t .ln-card.ln-s,.lugar-gio .gio-full{display:flex;align-items:center;gap:clamp(14px,1.6vw,22px)}
+.lugar-t .ln-card.ln-s .ic,.lugar-gio .gio-full .ic{--s:56px;--c:#201061;flex:0 0 56px;width:56px;height:56px;margin:0}
+.lugar-t .ln-card.ln-s p,.lugar-gio .gio-full p{flex:1}
+.lugar-t .ln-card.ln-l,.lugar-gio .gio-cards .ln-card.ln-l{position:relative}
+.lugar-t .ln-card.ln-l p,.lugar-gio .gio-cards .ln-card.ln-l p{padding-left:30px}
+.lugar-t .ln-card.ln-l::before,.lugar-gio .gio-cards .ln-card.ln-l::before{content:"";position:absolute;left:clamp(20px,2.2vw,30px);top:clamp(20px,2.2vw,30px);width:20px;height:calc(1em * 1.6);background:var(--p);-webkit-mask:url(data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20d%3D%27M4%2012h14m-5-6l6%206-6%206%27%20fill%3D%27none%27%20stroke%3D%27%23000%27%20stroke-width%3D%273%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%2F%3E%3C%2Fsvg%3E) center/20px 20px no-repeat;mask:url(data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20d%3D%27M4%2012h14m-5-6l6%206-6%206%27%20fill%3D%27none%27%20stroke%3D%27%23000%27%20stroke-width%3D%273%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%2F%3E%3C%2Fsvg%3E) center/20px 20px no-repeat}
+.lugar-gio .gio-cards .ln-card.ln-l::before{left:clamp(16px,1.6vw,20px);top:clamp(12px,1.3vw,16px);height:calc(1em * 1.5)}
+@media(min-width:861px){.lugar-gio .gio-cards .ln-card.ln-l::before{left:clamp(22px,2.6vw,36px);top:clamp(22px,2.3vw,32px)}}
+
+/* Tonello · ícono alineado a la primera línea y textos más anchos */
+.lugar-t .ln-card{padding:clamp(18px,1.8vw,24px) clamp(18px,1.7vw,24px)}
+.lugar-t .ln-card.ln-s{align-items:flex-start;gap:clamp(10px,1.1vw,16px)}
+.lugar-t .ln-card.ln-s .ic{--s:48px;flex:0 0 48px;width:48px;height:48px;margin:-2px 0 0 -4px}
+.lugar-t .ln-card.ln-l p{padding-left:28px}
+.lugar-t .ln-card.ln-l::before{left:clamp(18px,1.7vw,24px);top:clamp(18px,1.8vw,24px)}
+
+/* Quito · flechas alineadas con la primera línea de cada tarjeta */
+.lugar-q .ln-card.ln-l{position:relative}
+.lugar-q .ln-card.ln-l p{padding-left:28px}
+.lugar-q .ln-card.ln-l::before{content:"";position:absolute;left:clamp(22px,2.6vw,36px);top:clamp(22px,2.4vw,34px);width:20px;height:calc(1em * 1.6);background:var(--p);-webkit-mask:url(data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20d%3D%27M4%2012h14m-5-6l6%206-6%206%27%20fill%3D%27none%27%20stroke%3D%27%23000%27%20stroke-width%3D%273%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%2F%3E%3C%2Fsvg%3E) center/20px 20px no-repeat;mask:url(data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20d%3D%27M4%2012h14m-5-6l6%206-6%206%27%20fill%3D%27none%27%20stroke%3D%27%23000%27%20stroke-width%3D%273%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%2F%3E%3C%2Fsvg%3E) center/20px 20px no-repeat}
+
+/* Burbano · ícono a la izquierda, borde superior alineado con la primera línea */
+.lb-card:has(>.ic){display:flex;align-items:flex-start;gap:clamp(14px,1.8vw,24px)}
+.lb-card>.ic{--s:52px;--c:#201061;flex:0 0 52px;width:52px;height:52px;margin:0}
+.lb-card:has(>.ic) p{flex:1}
+.lb-card>.ic{margin-top:.3em}
+
+/* Sección 03 · íconos un poco más grandes */
+.lugar-t .ln-card.ln-s .ic{--s:60px;flex:0 0 60px;width:60px;height:60px}
+.lugar-gio .gio-full .ic{--s:68px;flex:0 0 68px;width:68px;height:68px}
+.lb-card>.ic{--s:64px;flex:0 0 64px;width:64px;height:64px}
+
+/* Guayaquil · íconos en las tarjetas principales, flechas en las secundarias, alineados a la primera línea */
+.lugar-v .ln-card.ln-s{display:flex;align-items:flex-start;gap:clamp(14px,1.8vw,24px)}
+.lugar-v .ln-card.ln-s .ic{--s:64px;--c:#fff;flex:0 0 64px;width:64px;height:64px;margin:.3em 0 0}
+.lugar-v .ln-card.ln-s p{flex:1}
+.lugar-v .ln-card.ln-l{position:relative}
+.lugar-v .ln-card.ln-l p{padding-left:28px}
+.lugar-v .ln-card.ln-l::before{content:"";position:absolute;left:clamp(20px,2.4vw,32px);top:clamp(20px,2.2vw,30px);width:20px;height:calc(1em * 1.6);background:var(--p);-webkit-mask:url(data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20d%3D%27M4%2012h14m-5-6l6%206-6%206%27%20fill%3D%27none%27%20stroke%3D%27%23000%27%20stroke-width%3D%273%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%2F%3E%3C%2Fsvg%3E) center/20px 20px no-repeat;mask:url(data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20d%3D%27M4%2012h14m-5-6l6%206-6%206%27%20fill%3D%27none%27%20stroke%3D%27%23000%27%20stroke-width%3D%273%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%2F%3E%3C%2Fsvg%3E) center/20px 20px no-repeat}
+.lugar-v .lv-wide::before{top:clamp(12px,1.35vw,18px)!important;height:calc(1em * 1.5)!important}
+
+/* Azuay · íconos a la izquierda, alineados a la primera línea */
+.lugar-z .ln-card.ln-s{display:flex;align-items:flex-start;gap:clamp(14px,1.8vw,24px)}
+.lugar-z .ln-card.ln-s .ic{--s:64px;--c:#fff;flex:0 0 64px;width:64px;height:64px;margin:.3em 0 0}
+.lugar-z .ln-card.ln-s p{flex:1}
+
+/* Azuay · primer cuadro más compacto y con el texto más ancho */
+.lugar-z .lz-wide{padding:clamp(14px,1.5vw,20px) clamp(20px,2.2vw,30px);line-height:1.5;align-items:center;gap:clamp(12px,1.4vw,20px)}
+.lugar-z .lz-wide .ic{margin:0}
+
+/* Azuay · los dos cuadros de abajo: el primero más angosto, el segundo más ancho */
+@media(min-width:861px){.lugar-z .lz-cards{grid-template-columns:2fr 3fr;gap:clamp(24px,2.2vw,40px)}}
+.lugar-z .lz-cards .ln-card.ln-s{padding:clamp(18px,1.8vw,26px) clamp(20px,2.2vw,30px);line-height:1.5;gap:clamp(14px,1.6vw,22px)}
+
+/* Cuenca · íconos a la izquierda, alineados a la primera línea */
+.lugar-c .ln-card.ln-s{display:flex;align-items:flex-start;gap:clamp(14px,1.8vw,24px)}
+.lugar-c .ln-card.ln-s .ic{--s:64px;--c:#201061;flex:0 0 64px;width:64px;height:64px;margin:.3em 0 0}
+.lugar-c .ln-card.ln-s p{flex:1}
+
+/* Otros datos · foto pequeña al pie de cada tarjeta */
+.otros .card{display:flex;flex-direction:column}
+.otros .card .od-foto{display:block;width:100%;height:clamp(78px,7vw,100px);object-fit:cover;border-radius:14px;margin-top:auto;flex:none}
+.otros .card>p:last-of-type{margin-bottom:clamp(14px,1.5vw,20px)}
+
+/* Otros datos · foto como pie de tarjeta: de borde a borde, pegada abajo */
+.sec .pano.otros .card{--pad:clamp(22px,2.4vw,32px);padding:var(--pad) var(--pad) 0;overflow:hidden}
+.sec .pano.otros .card .od-foto{width:calc(100% + var(--pad) * 2);max-width:none;margin:auto calc(var(--pad) * -1) 0;height:clamp(90px,8vw,120px);border-radius:0}
+.sec .pano.otros .card>p:last-of-type{margin-bottom:clamp(16px,1.8vw,24px)}
+
+/* 04 · primer bloque ("Tras la reforma…") centrado */
+.sec.t04>.wrap>p.txt.frag-c,.sec.t04>.wrap>p.txt.frag-c .clave{text-align:center!important}
+.sec.t04>.wrap>p.txt.frag-c .clave{margin-left:auto!important;margin-right:auto!important}
+
+/* 05 · requisitos: cada porcentaje con su texto en un cuadro */
+.req3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.6vw,22px);margin:clamp(10px,1.2vw,16px) 0 clamp(14px,1.6vw,22px)}
+.req3 .rq{background:#d4bbff;color:#201061;border-radius:20px;padding:clamp(18px,2vw,28px) clamp(20px,2.2vw,30px);display:flex;flex-direction:column;gap:4px}
+.req3 .rq b{display:block;font-weight:800;font-size:clamp(34px,4.2vw,56px);line-height:1;letter-spacing:-.02em;color:#201061}
+.req3 .rq span{font-size:clamp(16px,1.3vw,19px);line-height:1.4;color:#201061}
+.sec.t05>.wrap>p.txt.f5 .dosp{color:inherit}
+@media(max-width:860px){.req3{grid-template-columns:1fr}}
+
+/* 05 · cuadros de requisitos más cortos: número y texto en una fila */
+.req3 .rq{flex-direction:row;align-items:center;gap:clamp(10px,1.2vw,16px);padding:clamp(12px,1.35vw,18px) clamp(18px,2vw,26px)}
+.req3 .rq b{flex:none;font-size:clamp(30px,3.4vw,46px)}
+.req3 .rq span{line-height:1.3}
+.sec.t05>.wrap>p.txt.f5r{margin:0}
+.sec.t05>.wrap>p.txt.f5r{margin-top:clamp(10px,1.1vw,14px)}
+.sec.t05>.wrap>p.txt.f5r{margin-bottom:clamp(16px,1.9vw,26px)}
+
+/* 05 · requisitos: morado, verde y amarillo */
+.req3 .rq:nth-child(1){background:#a855ff}
+.req3 .rq:nth-child(1) b,.req3 .rq:nth-child(1) span{color:#fff}
+.req3 .rq:nth-child(2){background:#00c682}
+.req3 .rq:nth-child(3){background:#f0c145}
+
+/* Manabí · encuadre de la foto de Manta: que los cruceros queden completos */
+.sec .pano.otros .card .od-foto[src$="od-manabi.jpg"]{object-position:50% 78%;height:clamp(110px,10vw,150px)}
+.sec .pano.otros .card .od-foto[src$="od-manabi.jpg"]{height:clamp(90px,8vw,120px);object-position:50% 92%}
+
+/* 02 · móvil: los círculos con logos van arriba, en fila, y no se montan sobre el texto */
+@media(max-width:620px){
+  .sec.t02 .frag{grid-template-columns:1fr;row-gap:6px;align-items:start}
+  .sec.t02 .frag .frag-circ{grid-column:1;grid-row:1;flex-direction:row;justify-content:flex-start;align-self:start;order:0;gap:12px;margin:0 0 8px}
+  .sec.t02 .frag .f1{grid-column:1;grid-row:2;align-self:start}
+  .sec.t02 .frag .f2{grid-column:1;grid-row:3}
+  .sec.t02 .frag .f3{grid-column:1;grid-row:4}
+}
