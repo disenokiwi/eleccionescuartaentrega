@@ -599,3 +599,7 @@
 @media(min-width:861px){.lugar-q .ln-cards{grid-template-columns:1.25fr 1.3fr 1fr;gap:clamp(14px,1.6vw,22px)}}
 .lugar-q .ln-card{padding:clamp(18px,1.8vw,26px) clamp(16px,1.6vw,22px)}
 .lugar-q .ln-card.ln-l::before{left:clamp(16px,1.6vw,22px);top:clamp(18px,1.8vw,26px)}
+
+/* Otros datos · quedan dos tarjetas: dos columnas y Asambleístas conserva el celeste */
+.sec .pano.otros .card:nth-child(2){background:#00c3ff}
+@media(min-width:861px){.sec .pano.otros{grid-template-columns:repeat(2,minmax(0,1fr))}}
